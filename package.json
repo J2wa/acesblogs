@@ -1,0 +1,9 @@
+{
+  "name": "acesblogs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ACES Intelligence Newsroom — Editorials, Founder's Notes, AI Research & Announcements (news.acesintelligence.xyz)",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ACES News — Editorials, Research &amp; Founder’s Notes | ACES Intelligence</title>
+  <meta name="description" content="Official newsroom and research journal of ACES Intelligence. Read editorials, founder’s notes from Joshua Dela Cruz, AI evaluation methodology, partnerships, and ecosystem announcements.">
+  <meta name="theme-color" content="#1548ed">
+  <link rel="canonical" href="https://news.acesintelligence.xyz/">
+  <link rel="alternate" type="application/rss+xml" title="ACES Intelligence News RSS" href="https://news.acesintelligence.xyz/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ACES Intelligence News">
+  <meta property="og:url" content="https://news.acesintelligence.xyz/">
+  <meta property="og:title" content="ACES News — Where Human Mastery Becomes Machine Intelligence">
+  <meta property="og:description" content="Editorials, founder’s notes, AI evaluation research, partnerships, and company announcements from ACES Intelligence.">
+  <meta property="og:image" content="https://news.acesintelligence.xyz/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ACES News — Editorials, Research &amp; Founder’s Notes">
+  <meta name="twitter:description" content="Where human mastery becomes machine intelligence. Official newsroom &amp; research journal of ACES Intelligence.">
+  <meta name="twitter:image" content="https://news.acesintelligence.xyz/og-image.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/newsroom.css">
+  <link rel="stylesheet" href="/css/ecosystem-frame.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"ACES Intelligence News","url":"https://news.acesintelligence.xyz","description":"Official newsroom, research journal, and founder notes of ACES Intelligence.","publisher":{"@type":"Organization","name":"ACES Intelligence","url":"https://acesintelligence.xyz","logo":{"@type":"ImageObject","url":"https://news.acesintelligence.xyz/assets/logo.svg"}}}</script>
+  <script src="/assets/aces-logo.js" defer></script>
+  <script src="/js/posts-index.js" defer></script>
+  <script src="/js/newsroom.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#frontpage">Skip to main content</a>
+
+  <!-- ACES Intelligence Ecosystem Bar -->
+  <div class="aces-eco-bar" role="region" aria-label="ACES Intelligence Ecosystem switcher">
+    <div class="container aces-eco-bar__inner">
+      <a class="aces-eco-bar__brand" href="https://acesintelligence.xyz" title="ACES Intelligence" aria-label="ACES Intelligence main website">ACES Intelligence</a>
+      <div class="aces-eco-bar__tabs">
+        <a class="aces-eco-tab" href="https://business.acesintelligence.xyz" title="ACES Business — AI-powered business systems">ACES Business</a>
+        <a class="aces-eco-tab" href="https://agents.acesintelligence.xyz" title="ACES Agents — Dedicated AI employees for daily operations">ACES Agents</a>
+        <a class="aces-eco-tab" href="https://careers.acesintelligence.xyz" title="ACES Careers — Global talent and domain specialists">ACES Careers</a>
+        <a class="aces-eco-tab is-current" href="/" aria-current="page"><span class="aces-eco-tab__dot" aria-hidden="true"></span>ACES News</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Publication Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="brand-lockup" href="/" aria-label="ACES INTELLIGENCE | NEWS Home">
+        <span class="brand-lockup__logo">
+          <aces-logo id="headerLogo" size="50" wordmark="hide" animate="none" label="ACES Intelligence"><img src="/assets/logo.svg" alt="" width="50" height="39"></aces-logo>
+        </span>
+        <span class="brand-lockup__text">
+          <span class="brand-lockup__primary">ACES</span>
+          <span class="brand-lockup__secondary">INTELLIGENCE</span>
+        </span>
+        <span class="brand-lockup__divider" aria-hidden="true"></span>
+        <span class="brand-lockup__unit">NEWS</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation menu">
+        Menu
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary newsroom navigation">
+        <ul class="site-nav__links">
+          <li><a href="#frontpage" aria-current="page">Front Page</a></li>
+          <li><a href="#founders-desk">Founder’s Desk</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#archive" data-jump-category="partnerships">Partnerships</a></li>
+          <li><a href="#dispatch">Press &amp; Dispatch</a></li>
+        </ul>
+        <a class="btn btn--primary" href="#dispatch">Subscribe</a>
+      </nav>
+    </div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <main id="frontpage" tabindex="-1">
+    <!-- Broadsheet Masthead -->
+    <section class="masthead" aria-labelledby="masthead-heading">
+      <div class="container">
+        <div class="masthead__rule-top">
+          <span class="masthead__edition">ACES Intelligence Dispatch · Vol. 01 · Issue 08</span>
+          <span class="masthead__motto">Where human mastery becomes machine intelligence</span>
+          <span class="masthead__meta-right">
+            <span>Manila · Global</span>
+            <a class="masthead__rss" href="/feed.xml" aria-label="Subscribe to RSS feed">RSS</a>
+          </span>
+        </div>
+
+        <div class="masthead__title-row">
+          <div class="masthead__title-block">
+            <p class="masthead__kicker">Newsroom · Research · Founder’s Notes</p>
+            <h1 class="masthead__h1" id="masthead-heading">The ACES <em>Journal</em></h1>
+          </div>
+          <p class="masthead__deck">
+            Editorials, technical research notes, founder letters, and partnership dispatches on how verified human judgment shapes frontier AI and real-world business operations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Front Page Asymmetric Broadsheet -->
+    <section class="frontpage" aria-label="Lead story and latest dispatches">
+      <div class="container">
+        <div class="frontpage__grid">
+          <!-- Lead Feature -->
+          <article class="lead-story" data-reveal>
+            <a class="lead-story__media" href="/articles/where-human-mastery-becomes-machine-intelligence">
+              <img src="/assets/editorial/human-mastery.jpg" alt="Architectural crystal glass prisms refracting cobalt blue light across pale linen archival paper" width="1376" height="768" fetchpriority="high">
+            </a>
+            <div class="meta-line">
+              <span class="meta-cat">Lead Editorial</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <span>ACES-ED-001</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <time datetime="2026-12-02">December 2, 2026</time>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <span>6 min read</span>
+            </div>
+            <h2 class="lead-story__title">
+              <a href="/articles/where-human-mastery-becomes-machine-intelligence">Where Human Mastery Becomes Machine Intelligence</a>
+            </h2>
+            <p class="lead-story__excerpt">The first era of AI was won with compute and public internet data. The next—and far larger—era will be won by the organizations that encode verified human judgment.</p>
+            <div class="byline-row">
+              <div class="byline">
+                <span class="byline__avatar" aria-hidden="true">JD</span>
+                <div>
+                  <span class="byline__name">Joshua Dela Cruz</span>
+                  <span class="byline__role">Founder, ACES Intelligence</span>
+                </div>
+              </div>
+              <a class="read-link" href="/articles/where-human-mastery-becomes-machine-intelligence">Read the manifesto <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- Right Rail: The Wire -->
+          <aside class="wire-rail" aria-label="Latest dispatches">
+            <div class="wire-rail__head">
+              <h2 class="wire-rail__title">Latest Dispatches</h2>
+              <span class="wire-rail__count">Updated December 2, 2026</span>
+            </div>
+          <article class="wire-item">
+            <div class="meta-line">
+              <span class="meta-cat">Founder&#39;s Notes</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <time datetime="2026-11-26">November 26, 2026</time>
+            </div>
+            <h3 class="wire-item__headline"><a href="/articles/when-two-experts-disagree">When Two Experts Disagree: The Quality Assurance Lesson That Built ACES</a></h3>
+            <p class="wire-item__summary">In traditional data labeling, disagreement is penalized and flattened by majority vote. At ACES Intelligence, structured disagreement is how we discover the distinctions that guidelines missed.</p>
+            <div class="wire-item__foot">
+              <span>ACES-FN-012</span>
+              <span>5 min read</span>
+            </div>
+          </article>
+          <article class="wire-item">
+            <div class="meta-line">
+              <span class="meta-cat">Research</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <time datetime="2026-11-19">November 19, 2026</time>
+            </div>
+            <h3 class="wire-item__headline"><a href="/articles/beyond-majority-vote-vlm-adjudication">Beyond Majority Vote: Multi-Stage Adjudication Rubrics for VLM Reasoning</a></h3>
+            <p class="wire-item__summary">Scalar 1-to-5 scores hide whether a vision-language model misread an image or drew the wrong conclusion from accurate visual evidence. Our multi-stage adjudication framework isolates both.</p>
+            <div class="wire-item__foot">
+              <span>ACES-RN-004</span>
+              <span>8 min read</span>
+            </div>
+          </article>
+          <article class="wire-item">
+            <div class="meta-line">
+              <span class="meta-cat">Research</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <time datetime="2026-11-11">November 11, 2026</time>
+            </div>
+            <h3 class="wire-item__headline"><a href="/articles/evaluating-speech-ai-code-switching-noise">Evaluating Speech AI Across Accents, Code-Switching, and Real-World Acoustic Noise</a></h3>
+            <p class="wire-item__summary">A voice model that scores brilliantly on clean American English read speech frequently breaks on mid-sentence code-switching, café background noise, and domain terminology.</p>
+            <div class="wire-item__foot">
+              <span>ACES-RN-003</span>
+              <span>7 min read</span>
+            </div>
+          </article>
+          <article class="wire-item">
+            <div class="meta-line">
+              <span class="meta-cat">Partnerships</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <time datetime="2026-11-04">November 4, 2026</time>
+            </div>
+            <h3 class="wire-item__headline"><a href="/articles/fifty-sample-proof-before-scale-partner-program">The 50-Sample Proof Before Scale Standard: How ACES Partners With AI Labs and Enterprises</a></h3>
+            <p class="wire-item__summary">Enterprise buyers and AI research teams are tired of slide-deck promises. Our 50-sample Proof Before Scale standard puts inspectable data, rubrics, and edge-case logs on the table first.</p>
+            <div class="wire-item__foot">
+              <span>ACES-PT-006</span>
+              <span>5 min read</span>
+            </div>
+          </article>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder's Desk Deep-Navy Editorial Band -->
+    <section class="founders-band" id="founders-desk" aria-labelledby="founders-desk-heading">
+      <div class="container founders-band__inner">
+        <div data-reveal>
+          <p class="founders-band__kicker" id="founders-desk-heading">From the Founder’s Desk</p>
+          <blockquote class="founders-band__quote">“Where human mastery becomes machine intelligence.”</blockquote>
+          <p class="founders-band__copy">
+            We turn the judgment of the people who know the work best into the data, evaluations, and AI systems the world will run on. In these notes, I document the QA principles, operational trade-offs, and long-term bets behind ACES Intelligence.
+          </p>
+          <div class="founders-band__sig">
+            <span class="byline__avatar" aria-hidden="true">JD</span>
+            <div>
+              <span class="byline__name">Joshua Dela Cruz</span>
+              <span class="byline__role">Founder, ACES Intelligence · Manila, Philippines</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="founders-notes-stack" data-reveal>
+          <a class="founder-note-card" href="/articles/when-two-experts-disagree">
+            <div class="meta-line">
+              <span class="meta-cat">ACES-FN-012</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <time datetime="2026-11-26">November 26, 2026</time>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <span>5 min read</span>
+            </div>
+            <h3>When Two Experts Disagree: The Quality Assurance Lesson That Built ACES</h3>
+            <p>In traditional data labeling, disagreement is penalized and flattened by majority vote. At ACES Intelligence, structured disagreement is how we discover the distinctions that guidelines missed.</p>
+            <span class="read-link">Read founder’s note <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="founder-note-card" href="/articles/built-in-the-philippines-engineered-for-the-world">
+            <div class="meta-line">
+              <span class="meta-cat">ACES-FN-011</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <time datetime="2026-10-18">October 18, 2026</time>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <span>5 min read</span>
+            </div>
+            <h3>Built in the Philippines, Engineered for the World: Scaling Domain Expertise Globally</h3>
+            <p>For decades, the world knew the Philippines as a global center for service operations. In the AI era, that deep operational mastery is ready to lead a far higher-value frontier.</p>
+            <span class="read-link">Read founder’s note <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable & Searchable Editorial Index -->
+    <section class="archive-section" id="archive" aria-labelledby="archive-heading">
+      <div class="container">
+        <div class="section-bar">
+          <div>
+            <span class="section-bar__kicker">Complete Publication Archive</span>
+            <h2 class="section-bar__title" id="archive-heading">Editorial Index</h2>
+          </div>
+          <p class="section-bar__desc" id="resultsCount">8 publications</p>
+        </div>
+
+        <div class="controls-row">
+          <div class="filter-tabs" id="filterTabs" role="group" aria-label="Filter publications by category">
+          <button type="button" class="filter-tab is-active" data-category="all" aria-pressed="true">All <span class="filter-tab__count">8</span></button>
+          <button type="button" class="filter-tab" data-category="editorial" aria-pressed="false">Editorial <span class="filter-tab__count">2</span></button>
+          <button type="button" class="filter-tab" data-category="founders-notes" aria-pressed="false">Founder&#39;s Notes <span class="filter-tab__count">2</span></button>
+          <button type="button" class="filter-tab" data-category="research" aria-pressed="false">Research <span class="filter-tab__count">2</span></button>
+          <button type="button" class="filter-tab" data-category="partnerships" aria-pressed="false">Partnerships <span class="filter-tab__count">1</span></button>
+          <button type="button" class="filter-tab" data-category="announcements" aria-pressed="false">Announcements <span class="filter-tab__count">1</span></button>
+          </div>
+
+          <div class="search-controls">
+            <label class="search-box" aria-label="Search articles">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="archiveSearch" placeholder="Search notes, topics, tags…" autocomplete="off">
+              <kbd class="search-box__kbd" aria-hidden="true">/</kbd>
+            </label>
+
+            <select class="sort-select" id="archiveSort" aria-label="Sort articles">
+              <option value="latest">Latest first</option>
+              <option value="featured">Featured first</option>
+              <option value="oldest">Oldest first</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="story-grid" id="storyGrid">
+        <article class="story-card" data-category="editorial">
+          <a class="story-card__media" href="/articles/where-human-mastery-becomes-machine-intelligence">
+            <img src="/assets/editorial/human-mastery.jpg" alt="Architectural crystal glass prisms refracting cobalt blue light across pale linen archival paper" loading="lazy" width="688" height="384">
+          </a>
+          <div class="meta-line">
+            <span class="meta-cat">Editorial</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <time datetime="2026-12-02">December 2, 2026</time>
+          </div>
+          <h3 class="story-card__title"><a href="/articles/where-human-mastery-becomes-machine-intelligence">Where Human Mastery Becomes Machine Intelligence</a></h3>
+          <p class="story-card__excerpt">Compute is scaling and base models are converging. What separates a compelling AI demo from infrastructure trusted to run real industries is verified domain judgment—and that is the layer ACES Intelligence is built to own.</p>
+          <div class="story-card__foot">
+            <span class="story-card__author">Joshua Dela Cruz</span>
+            <span>6 min read</span>
+          </div>
+        </article>
+        <article class="story-card" data-category="founders-notes">
+          <a class="story-card__media" href="/articles/when-two-experts-disagree">
+            <img src="/assets/editorial/founder-notes.jpg" alt="Two overlapping geometric arcs and precision calibration rings in royal blue and deep navy on archival paper" loading="lazy" width="688" height="384">
+          </a>
+          <div class="meta-line">
+            <span class="meta-cat">Founder&#39;s Notes</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <time datetime="2026-11-26">November 26, 2026</time>
+          </div>
+          <h3 class="story-card__title"><a href="/articles/when-two-experts-disagree">When Two Experts Disagree: The Quality Assurance Lesson That Built ACES</a></h3>
+          <p class="story-card__excerpt">In traditional data labeling, disagreement is penalized and flattened by majority vote. At ACES Intelligence, structured disagreement is how we discover the distinctions that guidelines missed.</p>
+          <div class="story-card__foot">
+            <span class="story-card__author">Joshua Dela Cruz</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="story-card" data-category="research">
+          <a class="story-card__media" href="/articles/beyond-majority-vote-vlm-adjudication">
+            <img src="/assets/editorial/vlm-research.jpg" alt="Isometric composition of translucent sapphire and navy optical glass plates over subtle contour lines" loading="lazy" width="688" height="384">
+          </a>
+          <div class="meta-line">
+            <span class="meta-cat">Research</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <time datetime="2026-11-19">November 19, 2026</time>
+          </div>
+          <h3 class="story-card__title"><a href="/articles/beyond-majority-vote-vlm-adjudication">Beyond Majority Vote: Multi-Stage Adjudication Rubrics for VLM Reasoning</a></h3>
+          <p class="story-card__excerpt">Scalar 1-to-5 scores hide whether a vision-language model misread an image or drew the wrong conclusion from accurate visual evidence. Our multi-stage adjudication framework isolates both.</p>
+          <div class="story-card__foot">
+            <span class="story-card__author">ACES Evaluation Research Group</span>
+            <span>8 min read</span>
+          </div>
+        </article>
+        <article class="story-card" data-category="research">
+          <a class="story-card__media" href="/articles/evaluating-speech-ai-code-switching-noise">
+            <img src="/assets/editorial/vlm-research.jpg" alt="Layered translucent acoustic contours and optical framing plates in cobalt blue" loading="lazy" width="688" height="384">
+          </a>
+          <div class="meta-line">
+            <span class="meta-cat">Research</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <time datetime="2026-11-11">November 11, 2026</time>
+          </div>
+          <h3 class="story-card__title"><a href="/articles/evaluating-speech-ai-code-switching-noise">Evaluating Speech AI Across Accents, Code-Switching, and Real-World Acoustic Noise</a></h3>
+          <p class="story-card__excerpt">A voice model that scores brilliantly on clean American English read speech frequently breaks on mid-sentence code-switching, café background noise, and domain terminology.</p>
+          <div class="story-card__foot">
+            <span class="story-card__author">ACES Speech &amp; Linguistics Team</span>
+            <span>7 min read</span>
+          </div>
+        </article>
+        <article class="story-card" data-category="partnerships">
+          <a class="story-card__media" href="/articles/fifty-sample-proof-before-scale-partner-program">
+            <img src="/assets/editorial/partnerships-global.jpg" alt="Cobalt blue meridian arcs and translucent glass hemisphere radiating globally from the Philippines" loading="lazy" width="688" height="384">
+          </a>
+          <div class="meta-line">
+            <span class="meta-cat">Partnerships</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <time datetime="2026-11-04">November 4, 2026</time>
+          </div>
+          <h3 class="story-card__title"><a href="/articles/fifty-sample-proof-before-scale-partner-program">The 50-Sample Proof Before Scale Standard: How ACES Partners With AI Labs and Enterprises</a></h3>
+          <p class="story-card__excerpt">Enterprise buyers and AI research teams are tired of slide-deck promises. Our 50-sample Proof Before Scale standard puts inspectable data, rubrics, and edge-case logs on the table first.</p>
+          <div class="story-card__foot">
+            <span class="story-card__author">ACES Partnerships Desk</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="story-card" data-category="announcements">
+          <a class="story-card__media" href="/articles/one-ecosystem-one-standard">
+            <img src="/assets/editorial/ecosystem-agents.jpg" alt="Four interconnected matte-white and cobalt-blue architectural blocks in a harmonic loop on archival paper" loading="lazy" width="688" height="384">
+          </a>
+          <div class="meta-line">
+            <span class="meta-cat">Announcements</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <time datetime="2026-10-28">October 28, 2026</time>
+          </div>
+          <h3 class="story-card__title"><a href="/articles/one-ecosystem-one-standard">One Ecosystem, One Standard: Connecting ACES Intelligence, Business, Agents, Careers, and News</a></h3>
+          <p class="story-card__excerpt">With the launch of ACES News at news.acesintelligence.xyz, the ACES Intelligence ecosystem now brings research, operations software, AI employees, specialist careers, and company dispatches under one connected home.</p>
+          <div class="story-card__foot">
+            <span class="story-card__author">ACES Editorial Desk</span>
+            <span>4 min read</span>
+          </div>
+        </article>
+        <article class="story-card" data-category="founders-notes">
+          <a class="story-card__media" href="/articles/built-in-the-philippines-engineered-for-the-world">
+            <img src="/assets/editorial/partnerships-global.jpg" alt="Precision geometric globe arcs centered on the Philippines connecting major global regions" loading="lazy" width="688" height="384">
+          </a>
+          <div class="meta-line">
+            <span class="meta-cat">Founder&#39;s Notes</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <time datetime="2026-10-18">October 18, 2026</time>
+          </div>
+          <h3 class="story-card__title"><a href="/articles/built-in-the-philippines-engineered-for-the-world">Built in the Philippines, Engineered for the World: Scaling Domain Expertise Globally</a></h3>
+          <p class="story-card__excerpt">For decades, the world knew the Philippines as a global center for service operations. In the AI era, that deep operational mastery is ready to lead a far higher-value frontier.</p>
+          <div class="story-card__foot">
+            <span class="story-card__author">Joshua Dela Cruz</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="story-card" data-category="editorial">
+          <a class="story-card__media" href="/articles/designing-ai-employees-that-know-when-to-stop">
+            <img src="/assets/editorial/ecosystem-agents.jpg" alt="Minimalist modular architectural blocks with cobalt sightlines representing bounded agent workflows" loading="lazy" width="688" height="384">
+          </a>
+          <div class="meta-line">
+            <span class="meta-cat">Editorial</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <time datetime="2026-10-09">October 9, 2026</time>
+          </div>
+          <h3 class="story-card__title"><a href="/articles/designing-ai-employees-that-know-when-to-stop">Designing AI Employees That Know When to Stop</a></h3>
+          <p class="story-card__excerpt">Businesses do not reject AI because it is too slow—they reject it because one silent, unauthorized mistake destroys months of customer trust. Guardrails are what make autonomy usable.</p>
+          <div class="story-card__foot">
+            <span class="story-card__author">ACES Systems &amp; Agents Team</span>
+            <span>6 min read</span>
+          </div>
+        </article>
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No matching dispatches found</h3>
+          <p>Try clearing your search term or switching back to all categories.</p>
+          <button type="button" class="btn btn--ink" id="resetFiltersBtn">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Technical Notes Ledger -->
+    <section class="research-section" id="research" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-bar">
+          <div>
+            <span class="section-bar__kicker">ACES Evaluation &amp; Methodology</span>
+            <h2 class="section-bar__title" id="research-heading">Research &amp; Technical Notes</h2>
+          </div>
+          <p class="section-bar__desc">Open methodology briefs documenting how ACES designs rubrics, audits reasoning traces, and evaluates speech and vision-language models.</p>
+        </div>
+
+        <div class="research-ledger" data-reveal>
+          <article class="research-row">
+            <div class="research-row__id">ACES-RN-004</div>
+            <div class="research-row__mod">VLM &amp; Multimodal</div>
+            <div class="research-row__body">
+              <h3><a href="/articles/beyond-majority-vote-vlm-adjudication">Beyond Majority Vote: Multi-Stage Adjudication Rubrics for VLM Reasoning</a></h3>
+              <p>Scalar 1-to-5 scores hide whether a vision-language model misread an image or drew the wrong conclusion from accurate visual evidence. Our multi-stage adjudication framework isolates both.</p>
+            </div>
+            <div class="research-row__action">
+              <a class="read-link" href="/articles/beyond-majority-vote-vlm-adjudication">Read note <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="research-row">
+            <div class="research-row__id">ACES-RN-003</div>
+            <div class="research-row__mod">Speech &amp; Audio</div>
+            <div class="research-row__body">
+              <h3><a href="/articles/evaluating-speech-ai-code-switching-noise">Evaluating Speech AI Across Accents, Code-Switching, and Real-World Acoustic Noise</a></h3>
+              <p>A voice model that scores brilliantly on clean American English read speech frequently breaks on mid-sentence code-switching, café background noise, and domain terminology.</p>
+            </div>
+            <div class="research-row__action">
+              <a class="read-link" href="/articles/evaluating-speech-ai-code-switching-noise">Read note <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACES Dispatch Newsletter & Press Room -->
+    <section class="dispatch-section" id="dispatch" aria-labelledby="dispatch-heading">
+      <div class="container">
+        <div class="dispatch-grid">
+          <div class="dispatch-card" data-reveal>
+            <span class="dispatch-card__kicker">ACES Dispatch</span>
+            <h2 id="dispatch-heading">Receive new essays, research notes &amp; announcements.</h2>
+            <p>No noise or automated marketing blasts—only substantive editorials, founder letters, evaluation methodology notes, and major ACES Intelligence milestones.</p>
+
+            <ul class="dispatch-highlights">
+              <li><span>01</span>Founder’s letters and thesis essays from Joshua Dela Cruz</li>
+              <li><span>02</span>Open VLM, speech, and multimodal evaluation methodology notes</li>
+              <li><span>03</span>Partnership programs, ecosystem launches, and hiring dispatches</li>
+            </ul>
+
+            <form class="dispatch-form" id="dispatchForm" novalidate>
+              <div class="trap" aria-hidden="true">
+                <label for="dispatchWebsite">Leave empty</label>
+                <input id="dispatchWebsite" name="website" tabindex="-1" autocomplete="off">
+              </div>
+              <select name="track" id="dispatchTrack" aria-label="Preferred topics">
+                <option value="All Dispatches">All Dispatches (News, Research &amp; Founder’s Notes)</option>
+                <option value="Research & Evaluation">Research &amp; Model Evaluation Only</option>
+                <option value="Founder's Notes & Editorials">Founder’s Notes &amp; Editorials</option>
+                <option value="Partnerships & Press">Partnerships &amp; Press Releases</option>
+              </select>
+              <div class="dispatch-form__row">
+                <input type="email" id="dispatchEmail" name="email" required maxlength="254" placeholder="you@company.com" autocomplete="email" aria-label="Email address">
+                <button class="btn btn--primary" type="submit">Subscribe</button>
+              </div>
+              <p class="dispatch-form__note">Prefer RSS? Subscribe directly via <a href="/feed.xml" style="color:var(--blue);text-decoration:underline;text-underline-offset:3px">news.acesintelligence.xyz/feed.xml</a>.</p>
+              <p class="form-status" id="dispatchStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="press-card" data-reveal>
+            <span class="press-card__kicker">Press &amp; Media Kit</span>
+            <h2>Resources for journalists, partners &amp; analysts.</h2>
+            <p>Official brand assets, boilerplate copy, and direct newsroom contacts for ACES Intelligence.</p>
+
+            <ul class="press-list">
+              <li>
+                <span><strong>Press &amp; Editorial Desk</strong></span>
+                <a href="mailto:press@acesintelligence.xyz">press@acesintelligence.xyz</a>
+              </li>
+              <li>
+                <span><strong>Pilot &amp; Partner Inquiries</strong></span>
+                <a href="mailto:partners@acesintelligence.xyz">partners@acesintelligence.xyz</a>
+              </li>
+              <li>
+                <span><strong>ACES Vector Logos (Light &amp; Dark)</strong></span>
+                <span>
+                  <a href="/assets/logo.svg" download="aces-intelligence-logo.svg">Light SVG</a>
+                  &nbsp;·&nbsp;
+                  <a href="/assets/logo-white.svg" download="aces-intelligence-logo-white.svg">Dark SVG</a>
+                </span>
+              </li>
+              <li>
+                <span><strong>Official Company Boilerplate</strong></span>
+                <button type="button" id="copyBoilerplateBtn">Copy text</button>
+              </li>
+            </ul>
+
+            <p class="press-card__boilerplate" id="boilerplateText">
+              ACES Intelligence is building the human intelligence layer of the AI economy. Founded in the Philippines and operating globally, ACES turns the judgment of vetted domain experts into frontier training data, rigorous model evaluations, and autonomous business solutions through ACES Business and ACES Agents.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="aces-footer">
+    <div class="aces-footer-inner">
+      <div class="aces-footer-top">
+        <div>
+          <a class="aces-brand" href="https://acesintelligence.xyz" aria-label="ACES Intelligence home">
+            <aces-logo class="aces-logo-footer" theme="dark" animate="none" aria-hidden="true"><img src="/assets/logo-white.svg" alt="" width="148" height="116"></aces-logo>
+          </a>
+          <p>Where human mastery becomes machine intelligence.<br>Official newsroom &amp; research journal of ACES Intelligence.<br>Philippines · Working globally</p>
+        </div>
+
+        <nav class="aces-footer-pages" aria-label="Publication sections">
+          <a href="/?category=editorial#archive" data-jump-category="editorial">Editorials</a>
+          <a href="/?category=founders-notes#archive" data-jump-category="founders-notes">Founder’s Notes</a>
+          <a href="/?category=research#archive" data-jump-category="research">Research &amp; Methodology</a>
+          <a href="/?category=partnerships#archive" data-jump-category="partnerships">Partnerships</a>
+          <a href="/?category=announcements#archive" data-jump-category="announcements">Announcements</a>
+          <a href="/feed.xml">RSS Feed</a>
+        </nav>
+
+        <nav class="aces-footer-ecosystem" aria-label="ACES Ecosystem">
+          <a href="https://acesintelligence.xyz">ACES Intelligence</a>
+          <a href="https://acesintelligence.xyz/ecosystem">ACES Ecosystem</a>
+          <a href="https://business.acesintelligence.xyz">ACES Business</a>
+          <a href="https://agents.acesintelligence.xyz">ACES Agents</a>
+          <a href="https://careers.acesintelligence.xyz">ACES Careers</a>
+          <a href="https://news.acesintelligence.xyz">ACES News</a>
+        </nav>
+
+        <div class="aces-footer-actions">
+          <a class="icon-action" href="mailto:press@acesintelligence.xyz">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            <span>press@acesintelligence.xyz</span>
+          </a>
+          <a class="icon-action" href="mailto:partners@acesintelligence.xyz">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            <span>partners@acesintelligence.xyz</span>
+          </a>
+          <a class="icon-action" href="mailto:hello@acesintelligence.xyz">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            <span>hello@acesintelligence.xyz</span>
+          </a>
+          <a class="icon-action" href="https://www.linkedin.com/company/aces-intelligence" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7m0-10v.1M11 17v-7m0 3c0-4 6-4 6 0v4"/></svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="aces-footer-trust">
+        Media inquiries, speaking invitations, and NDA-backed research briefings: <a href="mailto:press@acesintelligence.xyz">press@acesintelligence.xyz</a>.
+      </div>
+      <div class="aces-footer-bottom">
+        <span>© <span id="year">2026</span> ACES Intelligence — News, Research &amp; Founder’s Notes.</span>
+        <span>news.acesintelligence.xyz · Philippines · Working globally</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

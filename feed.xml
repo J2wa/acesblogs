@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ACES Intelligence News</title>
+    <link>https://news.acesintelligence.xyz/</link>
+    <atom:link href="https://news.acesintelligence.xyz/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Where human mastery becomes machine intelligence. Editorials, founder's notes, AI research, and announcements from ACES Intelligence.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 04 Dec 2026 15:55:35 GMT</lastBuildDate>
+    <item>
+      <title>Where Human Mastery Becomes Machine Intelligence</title>
+      <link>https://news.acesintelligence.xyz/articles/where-human-mastery-becomes-machine-intelligence</link>
+      <guid isPermaLink="true">https://news.acesintelligence.xyz/articles/where-human-mastery-becomes-machine-intelligence</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Editorial</category>
+      <description>Compute is scaling and base models are converging. What separates a compelling AI demo from infrastructure trusted to run real industries is verified domain judgment—and that is the layer ACES Intelligence is built to own.</description>
+    </item>
+    <item>
+      <title>When Two Experts Disagree: The Quality Assurance Lesson That Built ACES</title>
+      <link>https://news.acesintelligence.xyz/articles/when-two-experts-disagree</link>
+      <guid isPermaLink="true">https://news.acesintelligence.xyz/articles/when-two-experts-disagree</guid>
+      <pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
+      <category>Founder&apos;s Notes</category>
+      <description>In traditional data labeling, disagreement is penalized and flattened by majority vote. At ACES Intelligence, structured disagreement is how we discover the distinctions that guidelines missed.</description>
+    </item>
+    <item>
+      <title>Beyond Majority Vote: Multi-Stage Adjudication Rubrics for VLM Reasoning</title>
+      <link>https://news.acesintelligence.xyz/articles/beyond-majority-vote-vlm-adjudication</link>
+      <guid isPermaLink="true">https://news.acesintelligence.xyz/articles/beyond-majority-vote-vlm-adjudication</guid>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 GMT</pubDate>
+      <category>Research</category>
+      <description>Scalar 1-to-5 scores hide whether a vision-language model misread an image or drew the wrong conclusion from accurate visual evidence. Our multi-stage adjudication framework isolates both.</description>
+    </item>
+    <item>
+      <title>Evaluating Speech AI Across Accents, Code-Switching, and Real-World Acoustic Noise</title>
+      <link>https://news.acesintelligence.xyz/articles/evaluating-speech-ai-code-switching-noise</link>
+      <guid isPermaLink="true">https://news.acesintelligence.xyz/articles/evaluating-speech-ai-code-switching-noise</guid>
+      <pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
+      <category>Research</category>
+      <description>A voice model that scores brilliantly on clean American English read speech frequently breaks on mid-sentence code-switching, café background noise, and domain terminology.</description>
+    </item>
+    <item>
+      <title>The 50-Sample Proof Before Scale Standard: How ACES Partners With AI Labs and Enterprises</title>
+      <link>https://news.acesintelligence.xyz/articles/fifty-sample-proof-before-scale-partner-program</link>
+      <guid isPermaLink="true">https://news.acesintelligence.xyz/articles/fifty-sample-proof-before-scale-partner-program</guid>
+      <pubDate>Wed, 04 Nov 2026 08:00:00 GMT</pubDate>
+      <category>Partnerships</category>
+      <description>Enterprise buyers and AI research teams are tired of slide-deck promises. Our 50-sample Proof Before Scale standard puts inspectable data, rubrics, and edge-case logs on the table first.</description>
+    </item>
+    <item>
+      <title>One Ecosystem, One Standard: Connecting ACES Intelligence, Business, Agents, Careers, and News</title>
+      <link>https://news.acesintelligence.xyz/articles/one-ecosystem-one-standard</link>
+      <guid isPermaLink="true">https://news.acesintelligence.xyz/articles/one-ecosystem-one-standard</guid>
+      <pubDate>Wed, 28 Oct 2026 08:00:00 GMT</pubDate>
+      <category>Announcements</category>
+      <description>With the launch of ACES News at news.acesintelligence.xyz, the ACES Intelligence ecosystem now brings research, operations software, AI employees, specialist careers, and company dispatches under one connected home.</description>
+    </item>
+    <item>
+      <title>Built in the Philippines, Engineered for the World: Scaling Domain Expertise Globally</title>
+      <link>https://news.acesintelligence.xyz/articles/built-in-the-philippines-engineered-for-the-world</link>
+      <guid isPermaLink="true">https://news.acesintelligence.xyz/articles/built-in-the-philippines-engineered-for-the-world</guid>
+      <pubDate>Sun, 18 Oct 2026 08:00:00 GMT</pubDate>
+      <category>Founder&apos;s Notes</category>
+      <description>For decades, the world knew the Philippines as a global center for service operations. In the AI era, that deep operational mastery is ready to lead a far higher-value frontier.</description>
+    </item>
+    <item>
+      <title>Designing AI Employees That Know When to Stop</title>
+      <link>https://news.acesintelligence.xyz/articles/designing-ai-employees-that-know-when-to-stop</link>
+      <guid isPermaLink="true">https://news.acesintelligence.xyz/articles/designing-ai-employees-that-know-when-to-stop</guid>
+      <pubDate>Fri, 09 Oct 2026 08:00:00 GMT</pubDate>
+      <category>Editorial</category>
+      <description>Businesses do not reject AI because it is too slow—they reject it because one silent, unauthorized mistake destroys months of customer trust. Guardrails are what make autonomy usable.</description>
+    </item>
+  </channel>
+</rss>
