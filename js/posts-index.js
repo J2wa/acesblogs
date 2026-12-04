@@ -1,5 +1,34 @@
 window.ACES_POSTS = [
   {
+    "slug": "from-17-year-old-annotator-to-founding-aces-intelligence",
+    "title": "From a 17-Year-Old Crowd Annotator to Founding ACES Intelligence",
+    "subtitle": "How Toloka, Microsoft UHRS, a civil engineering detour, Linux, agentic AI, and 10,000 rows of QA taught me why human judgment can never be automated away.",
+    "category": "Founder's Notes",
+    "categorySlug": "founders-notes",
+    "featured": true,
+    "lead": false,
+    "date": "2026-12-04",
+    "dateDisplay": "December 4, 2026",
+    "readTime": "7 min read",
+    "issueCode": "ACES-FN-013",
+    "author": {
+      "name": "Joshua Dela Cruz",
+      "role": "Founder, ACES Intelligence",
+      "initials": "JD"
+    },
+    "cover": "/assets/editorial/founder-journey.jpg",
+    "coverAlt": "Ascending cobalt blue and navy architectural glass steps rising from civil engineering drafting lines toward a crystal prism",
+    "coverCaption": "From ground-floor data crowdsourcing at 17 to scaling a 50-person AI evaluation and systems organization.",
+    "tags": [
+      "Founder's Story",
+      "RLHF",
+      "Quality Assurance",
+      "Multimodal AI",
+      "Origin"
+    ],
+    "excerpt": "I started in AI at 17 doing entity mapping, web search evaluation, and product sorting on crowdsourcing platforms. After watching my own QA workflow get replaced by AI—and auditing nearly 10,000 rows of human evaluation—I founded ACES Intelligence with 4 people and scaled it to 50."
+  },
+  {
     "slug": "where-human-mastery-becomes-machine-intelligence",
     "title": "Where Human Mastery Becomes Machine Intelligence",
     "subtitle": "The first era of AI was won with compute and public internet data. The next—and far larger—era will be won by the organizations that encode verified human judgment.",

@@ -351,7 +351,7 @@ ${renderHeader(true)}
           <aside class="wire-rail" aria-label="Latest dispatches">
             <div class="wire-rail__head">
               <h2 class="wire-rail__title">Latest Dispatches</h2>
-              <span class="wire-rail__count">Updated ${esc(leadPost.dateDisplay)}</span>
+              <span class="wire-rail__count">Updated ${esc(posts[0].dateDisplay)}</span>
             </div>
 ${wireHtml}
           </aside>
